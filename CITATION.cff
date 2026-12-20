@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software when reporting results."
+title: "Local print vision"
+authors:
+  - name: OmniTechs
+repository-code: "https://github.com/omnitechs/print-vision-local"
+license: MIT
+type: software
