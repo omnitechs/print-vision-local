@@ -1,5 +1,7 @@
 # Local print vision
 
+[English](README.md) · [Nederlands](README.nl.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+
 Run the Obico spaghetti detector on JPEG snapshots with a local, token-protected CPU inference service.
 
 
